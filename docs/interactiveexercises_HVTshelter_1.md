@@ -10,18 +10,22 @@ We are gathering community input to better prepare for severe winter storms and 
 
 ### Survey Questions
 
-* **Optional Participant Info:** `Optional - Name / Role / Email (enter NA to opt out of this question)`
-* **1. Most Important Existing Location** *(Select one)*:
-  1. Hoopa Neighborhood Facilities *(Warming center & device charging)*
-  2. Tsewenaldin Inn *(Overnight lodging / rooms)*
-  3. K'isdiya:n ya'kya:n-ding Senior Nutrition Center *(Elder support & hot meals)*
-  4. K'ima:w Medical Center *(Medical care & medical device power)*
-  5. Kim Yerton Memorial Library / Local Schools *(Daytime warmth & Wi-Fi)*
-  6. Hoopa Fire Dept / Tribal OES *(Emergency updates & recovery coordination)*
-* **2. Other Shelter Locations & Services** *(Yes — Add a location / No — Finish survey)*:
-  * **Location Name:** What is the name or landmark of this location?
-  * **Services Provided** *(Select all that apply / Open text)*: Heated indoor space/warming, Overnight sleeping/beds, Backup power (phone & medical equipment charging), Hot meals & drinking water, Basic medical/first aid support, Wi-Fi/emergency updates, or Other
-  * **Repeat:** Option to save & add another shelter location or submit survey
+**Optional Participant Info:** `Optional - Name / Role / Email (enter NA to opt out of this question)`
+
+**1. Most Important Existing Location** *(Select one)*:
+
+1. Hoopa Neighborhood Facilities *(Warming center & device charging)*
+2. Tsewenaldin Inn *(Overnight lodging / rooms)*
+3. K'isdiya:n ya'kya:n-ding Senior Nutrition Center *(Elder support & hot meals)*
+4. K'ima:w Medical Center *(Medical care & medical device power)*
+5. Kim Yerton Memorial Library / Local Schools *(Daytime warmth & Wi-Fi)*
+6. Hoopa Fire Dept / Tribal OES *(Emergency updates & recovery coordination)*
+
+**2. Other Shelter Locations & Services** *(Yes — Add a location / No — Finish survey)*:
+
+* **Location Name:** What is the name or landmark of this location?
+* **Services Provided** *(Select all that apply / Open text)*: Heated indoor space/warming, Overnight sleeping/beds, Backup power (phone & medical equipment charging), Hot meals & drinking water, Basic medical/first aid support, Wi-Fi/emergency updates, or Other
+* **Repeat:** Option to save & add another shelter location or submit survey
 
 To start the activity, send 
 
