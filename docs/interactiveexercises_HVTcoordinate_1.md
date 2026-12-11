@@ -1,4 +1,4 @@
-# Exercise 4: HVTcoordinate--Coordinating resources before and during disasters
+# HVTcoordinate--Coordinating resources before and during disasters
 
 For this illustration, we examine the setup of and needs for resources at three shelter facilities, with people role playing different roles.  This could also be set up with non-hypothetical roles, locations and needs, informed by experts, reports, and community exercises like the ones we have already explored.
 

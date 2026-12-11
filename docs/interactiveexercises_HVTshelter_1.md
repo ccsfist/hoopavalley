@@ -1,4 +1,4 @@
-# Exercise 5: HVTshelter--Mapping Community Shelters & Services
+# HVTshelter--Mapping Community Shelters & Services
 
 We are gathering community input to better prepare for severe winter storms and multi-day power outages in Hoopa Valley. Your answers help identify which shelter locations and services matter most to your household.
 

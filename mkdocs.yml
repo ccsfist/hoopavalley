@@ -22,8 +22,8 @@ nav:
 - 'interactiveexercises_HVTsafe_2.md'
 - 'interactiveexercises_HVTcoordinate_1.md'
 - 'interactiveexercises_HVTcoordinate_2.md'
-- 'interactiveexercises_HVTshelter_1.md'
-- 'interactiveexercises_HVTshelter_2.md'
+#- 'interactiveexercises_HVTshelter_1.md'
+#- 'interactiveexercises_HVTshelter_2.md'
 - 'hoopavalleynetwork.md'
 
 plugins:

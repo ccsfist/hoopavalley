@@ -1,4 +1,4 @@
-# Exercise 5: HVTshelter Responses
+# HVTshelter Responses
 
 <style>
   .live-frame { position: relative; height: 90vh; }

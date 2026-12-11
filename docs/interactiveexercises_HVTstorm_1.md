@@ -1,4 +1,4 @@
-# Exercise 1: HVTstorm--Learning from Experts and the Community
+# HVTstorm--Learning from Experts and the Community
 
 This simulation is an example of gathering lived storm experiences from both residents and responders to identify real-world case studies and community needs to inform disaster preparedness and response
 

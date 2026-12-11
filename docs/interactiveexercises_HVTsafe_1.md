@@ -1,4 +1,4 @@
-# Exercise 3: HVTsafe: Safe Space for Challenging Discussions 
+# HVTsafe: Safe Space for Challenging Discussions 
 
 This is an example of an exercise to help in disaster preparedness through a safe space for challenging discussions.
 

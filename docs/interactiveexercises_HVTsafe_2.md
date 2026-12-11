@@ -1,4 +1,4 @@
-# Exercise 3: HVTsafe Responses
+# HVTsafe Responses
 
 <style>
   .live-frame { position: relative; height: 90vh; }

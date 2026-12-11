@@ -1,4 +1,4 @@
-# Exercise 2: HVTalert Responses
+# HVTalert Responses
 
 <style>
   .live-frame { position: relative; height: 90vh; }

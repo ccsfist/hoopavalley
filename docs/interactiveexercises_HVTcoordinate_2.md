@@ -1,4 +1,4 @@
-# Exercise 4: HVTcoordinate Responses
+# HVTcoordinate Responses
 
 <style>
   .live-frame { position: relative; height: 90vh; }
