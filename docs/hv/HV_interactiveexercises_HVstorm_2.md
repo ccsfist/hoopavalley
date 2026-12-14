@@ -1,4 +1,4 @@
-# HVTshelter Responses
+# HVstorm Responses
 
 <style>
   .live-frame { position: relative; height: 90vh; }
@@ -24,9 +24,10 @@
     <div>Loading live results…</div>
   </div>
   <iframe
-    src="https://streamlit.app"
+    src="https://twowaydisplay.streamlit.app/?game=hvstorm&amp;view=all&amp;embed=true"
     onload="var o=this.previousElementSibling; setTimeout(function(){ o.classList.add('done'); }, 2000);">
   </iframe>
 </div>
 
-<div id="slide-config" data-type="start" data-next="../hoopavalleynetwork/"> </div>
+
+<div id="slide-config" data-type="start" data-next="../HV_interactiveexercises_HValert_1/"> </div>
