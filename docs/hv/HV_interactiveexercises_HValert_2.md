@@ -24,7 +24,7 @@
     <div>Loading live results…</div>
   </div>
   <iframe
-    src="https://twowaydisplay.streamlit.app/?game=Flood&amp;view=all&amp;present=1&amp;embed=true"
+    src="https://twowaydisplay.streamlit.app/?game=hvalert&amp;view=all&amp;present=1&amp;embed=true"
     onload="var o=this.previousElementSibling; setTimeout(function(){ o.classList.add('done'); }, 2000);">
   </iframe>
 </div>
