@@ -1,15 +1,4 @@
 # Next Steps
-
-## Deployment and Regional Replication?
-
-This framework is built to be adapted and self-hosted by neighboring Tribal Nations:
-
-- **Multi-hazard ready:** Customize the SMS scripts for wildfires, floods, or other regional emergencies.
-- **Local landmarks & language:** Utilize local road names, shelter locations, and Tribal audio recordings.
-- **Inter-Tribal mutual aid:** Share operational lessons across Yurok, Karuk, and neighboring communities.
-- **Explore the open code:** at [columbia-desdr.github.io](https://columbia-desdr.github.io)
-- **Contact the team:** Reach out to **daniel.osgood@columbia.edu** at the National Center for Disaster Preparedness
-
 ## Discussing Hoopa Valley next steps
 
 What next steps make sense, and how do we organize them?
@@ -30,6 +19,19 @@ What next steps make sense, and how do we organize them?
 - Do follow up discussions with additional disaster institutions make sense, if so, what?
 
 - What other thoughts, questions to people have?
+
+<!-- slide-break -->
+
+## Deployment and Regional Replication?
+
+This framework is built to be adapted and self-hosted by neighboring Tribal Nations:
+
+- **Multi-hazard ready:** Customize the SMS scripts for wildfires, floods, or other regional emergencies.
+- **Local landmarks & language:** Utilize local road names, shelter locations, and Tribal audio recordings.
+- **Inter-Tribal mutual aid:** Share operational lessons across Yurok, Karuk, and neighboring communities.
+- **Explore the open code:** at [columbia-desdr.github.io](https://columbia-desdr.github.io)
+- **Contact the team:** Reach out to **daniel.osgood@columbia.edu** at the National Center for Disaster Preparedness
+
 
 **THANKS!!!**
 

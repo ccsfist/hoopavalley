@@ -4,6 +4,10 @@ Existing emergency systems rely on one-way alerts that broadcast information wit
 
 We want to discuss with you how you might be able to unlock opportunities using two way disaster communications.
 
+![](HoopaExperts.jpg)
+
+<!-- slide-break -->
+
 | One-Way Alerts (Already Exist) | Two-Way SMS (New Opportunity) |
 | :--- | :--- |
 | **Zero feedback:** Responders may not know who needs to be rescued. Residents may not know what to do or where to go | **Live triage:** Residents voice their own needs directly. |
@@ -13,7 +17,6 @@ We want to discuss with you how you might be able to unlock opportunities using 
 
 ## Think about how you might use two way communication in disasters
 
-![](HoopaExperts.jpg)
 
 
 ## Hoopa Valley Operational Reality

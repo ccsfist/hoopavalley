@@ -10,10 +10,6 @@ How well did needs match what was offered?
 
 - What are the key logistical questions for Hoopa Valley, and how might we focus on those?
 
-- Should we include other locations
-
-The map has locations mentioned in Hoopa Valley Emergency Protocol Documents.  Should we include other key locations?
-
-<iframe src="https://ccsfist.github.io/hoopavalley/ReportMentionedLocations.html" width="100%" height="600" style="border:none;"></iframe>
+- Should we include other locations?
 
 <div id="slide-config" data-type="start" data-next="../next_steps/"> </div>
