@@ -14,22 +14,6 @@ To start the activity, send by text or WhatsApp to
 
 To end the activity at any time send **#bye**
 
-## The next slide will show the results of the exercise
-
--- **It shows what is offered at each location**
-
-- **Click on "Needs" to see what people needed**
-
-- **click on <-Results to see the gap between what people need and what was offered**
-
-- If you did this again, could you better align needs and what was offered?
-
-- Are there chances it could get worse if you didn't update the communication?
-
-- How might you use versions of this before or during a disaster?
-
-Note, the locations in the game are drawn as hypothetical points from the below map of locations mentioned in Hoopa Valley Emergency Protocol Documents.  What locations would be most appropriate for a real world implimentation?
-
-<iframe src="https://ccsfist.github.io/hoopavalley/ReportMentionedLocations.html" width="100%" height="600" style="border:none;"></iframe>
+The next slide will show the results of the exercise
 
 <div id="slide-config" data-type="start" data-next="../HV_interactiveexercises_HVcoordinate_2/"> </div>

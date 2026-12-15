@@ -22,9 +22,10 @@ nav:
 - 'hv/HV_interactiveexercises_HVsafe_2.md'
 - 'hv/HV_interactiveexercises_HVcoordinate_1.md'
 - 'hv/HV_interactiveexercises_HVcoordinate_2.md'
+- 'coordinate_discussion.md'
+- 'next_steps.md'
 #- 'hv/HV_interactiveexercises_HVshelter_1.md'
 #- 'hv/HV_interactiveexercises_HVshelter_2.md'
-- 'hoopavalleynetwork.md'
 
 plugins:
   - search

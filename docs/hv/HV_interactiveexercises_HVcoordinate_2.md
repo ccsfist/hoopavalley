@@ -30,4 +30,4 @@
 </div>
 
 
-<div id="slide-config" data-type="start" data-next="../HV_interactiveexercises_HVshelter_1/"> </div>
+<div id="slide-config" data-type="start" data-next="../coordinate_discussion/"> </div>
