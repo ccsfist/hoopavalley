@@ -12,7 +12,7 @@ To start the activity, send
 
 To end the activity at any time send **#bye**
 
-The results of the activity are on the next page.  
+<!-- slide-break -->
 
 - How could you use these approaches for disaster preparedness?  
 
