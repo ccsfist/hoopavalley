@@ -1,6 +1,6 @@
 # HVcoordinate--Coordinating resources before and during disasters
 
-For this illustration, we examine the setup of and needs for resources at three shelter facilities, with people role playing different roles.  This could also be set up with non-hypothetical roles, locations and needs, informed by experts, reports, and community exercises like the ones we have already explored.
+For this illustration, we examine the setup of and needs for resources at three shelter facilities, with people taking on different roles. This could also be set up with non-hypothetical roles, locations and needs, informed by experts, reports, and community exercises like the ones we have already explored.
 
 To align logistics across the entire community, `HVcoordinate` runs three simultaneous tracks:
 
@@ -20,13 +20,13 @@ To end the activity at any time send **#bye**
 
 - **Click on "Needs" to see what people needed**
 
-- **click on <-Results to see the gap between what people need and what is offeed**
+- **click on <-Results to see the gap between what people need and what was offered**
 
-- If you go again, could you better align needs and what is offered?
+- If you did this again, could you better align needs and what was offered?
 
-- Are there chances it could get worse if you dont update the communication?
+- Are there chances it could get worse if you didn't update the communication?
 
-- How might you use versions of this before, during a disaster?
+- How might you use versions of this before or during a disaster?
 
 Note, the locations in the game are drawn as hypothetical points from the below map of locations mentioned in Hoopa Valley Emergency Protocol Documents.  What locations would be most appropriate for a real world implimentation?
 

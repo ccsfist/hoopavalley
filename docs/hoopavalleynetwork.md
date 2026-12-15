@@ -28,7 +28,7 @@ This framework is built to be adapted and self-hosted by neighboring Tribal Nati
 
 ## Try the Demo & Get Involved
 
-Bring two-way SMS readiness exercises to your Nation:
+Bring two-way SMS readiness exercises to your Tribal Nation:
 
 - **Test live keywords:** Text the demo line at **+1 (646) 217-0881**
 - **Explore the open code:** at [columbia-desdr.github.io](https://columbia-desdr.github.io)
