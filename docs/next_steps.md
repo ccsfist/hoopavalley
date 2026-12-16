@@ -1,5 +1,6 @@
 # Next Steps
-## Discussing Hoopa Valley next steps
+
+## Discussing Hoopa Valley Tribe next steps
 
 What next steps make sense, and how do we organize them?
 
@@ -12,13 +13,13 @@ What next steps make sense, and how do we organize them?
 - Would it make sense to have a broader community work through the HVsave and HVcoordinate exercises?
 	- Should we use these more demonstration versions to understand how to build what people might value more, or rework them first?
 
-## Discussing Broader next steps
+## Discussing broader next steps
 
-- Do follow up discussions with additional Tribal Nations make sense, if so, what?
+- Do follow-up discussions with additional Tribal Nations make sense, if so, what?
 
 - Do follow up discussions with additional disaster institutions make sense, if so, what?
 
-- What other thoughts, questions to people have?
+- What other thoughts, questions do people have?
 
 <!-- slide-break -->
 

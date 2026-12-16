@@ -2,7 +2,7 @@
 
 <img src="HoopaFireDepartment.jpg" alt="Hoopa Fire" style="width:300px;">
 
-## We focus now on winter storms, Wildfires are next!
+## We focus now on winter storms, wildfires are next!
 
 **Hoopa Valley Tribe • Columbia NCDP • Tribal Resilience Initiative**
 
